@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.zip
+.venv/
+venv/
+.vs/
+bin/
+obj/
+.DS_Store
+Thumbs.db
+artifacts/
+projectstatus.txt

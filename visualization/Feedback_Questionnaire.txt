@@ -1,0 +1,116 @@
+Energy Management Simulator
+First User Feedback Questionnaire
+
+Thank you for testing the Energy Management Simulator.
+
+This is an early prototype. The purpose of this test is not to judge the final product, but to understand what is clear, what is confusing, and what could be improved.
+
+Please answer based on your first experience using the simulator.
+
+---
+
+1. Did the simulator start and run successfully?
+
+Yes / No
+
+If no, please describe what happened:
+
+---
+
+2. Before using the simulator, what did you think it was showing?
+
+Answer:
+
+---
+
+3. Was it clear what the main objects represented?
+
+Laser:
+Yes / No / Unsure
+
+Mirror:
+Yes / No / Unsure
+
+Target:
+Yes / No / Unsure
+
+Comments:
+
+---
+
+4. Was the relationship between the objects clear?
+
+Laser → Mirror → Reflected Energy → Target
+
+Yes / No / Unsure
+
+Comments:
+
+---
+
+5. Did you understand what changing the controls did?
+
+Laser power:
+Yes / No / Unsure
+
+Laser angle:
+Yes / No / Unsure
+
+Mirror angle:
+Yes / No / Unsure
+
+Comments:
+
+---
+
+6. What did you try first when you opened the simulator?
+
+Answer:
+
+---
+
+7. Was anything confusing or difficult to understand?
+
+Answer:
+
+---
+
+8. Did the visual experiment help you understand what was happening?
+
+Yes / No / Unsure
+
+What helped or did not help?
+
+---
+
+9. Did you understand what the optimization feature was doing?
+
+Yes / No / Unsure
+
+Comments:
+
+---
+
+10. What was the most interesting part of the simulator?
+
+Answer:
+
+---
+
+11. What would you improve or change?
+
+Answer:
+
+---
+
+12. After using it, would you recommend someone else try it?
+
+Yes / No / Maybe
+
+Why?
+
+---
+
+Additional comments:
+
+---

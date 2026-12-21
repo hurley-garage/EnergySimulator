@@ -1,0 +1,34 @@
+{
+  "claim_id": "TE-SIM-RUN-0038",
+  "timestamp": "2026-12-20T12:37:24",
+  "claim_text": "At 100.0 mW source power, 5.0\u00b0 mirror angle, and 80% reflectivity, radiation pressure produces 598.13 pN force and 2.991 mrad static deflection with 20.00 mW absorbed heat.",
+  "confidence": {
+    "rating": "High (Simulated)",
+    "score_percent": 95,
+    "rationale": "Calculated directly from F = (1 + alpha) * P * cos(theta) / c and static torsion-fiber constants in Energy_Simulator."
+  },
+  "measurements": {
+    "run_number": 38,
+    "source_power_mw": 100.0,
+    "mirror_angle_deg": 5,
+    "beam_angle_deg": 10,
+    "mirror_reflectivity": 0.8,
+    "received_energy": 55.6,
+    "target_hit": true,
+    "photon_force_pn": 598.13,
+    "absorbed_heat_mw": 20.0,
+    "vane_deflection_mrad": 2.991,
+    "estimated_thermal_drift_mrad": 10.0,
+    "photon_to_thermal_snr": 0.3,
+    "signal_status": "MASKED_BY_HEAT"
+  },
+  "evidence_limitations": [
+    "Thermal drift from air currents and surface heating is not yet subtracted.",
+    "Assumes static tabletop constants (lever_arm = 0.05 m, torsion_k = 1.0e-8 N*m/rad)."
+  ],
+  "decision_frame": "TruthEngine provides evidence, not conclusions. You decide what action makes sense for you.",
+  "audit_metadata": {
+    "evaluated_by": "Energy_Simulator",
+    "requires_rapidfix": false
+  }
+}
